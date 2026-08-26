@@ -12,11 +12,11 @@ ModelUseGate is a reusable GenLayer Intelligent Contract that evaluates proposed
 
 ## Evidence
 
-- GitHub repository: add after publishing
-- Immutable contract source: add after publishing
-- Tests and README: add after publishing
-- Bradbury contract: add after deployment
-- Deployment transaction: add after deployment
+- GitHub repository: https://github.com/jasonmirza1/genlayer-modelusegate
+- Immutable contract source: https://github.com/jasonmirza1/genlayer-modelusegate/blob/eef86b0476c627cf605ef42f78a56c1b89975df7/contracts/modelusegate.py
+- Tests: https://github.com/jasonmirza1/genlayer-modelusegate/tree/eef86b0476c627cf605ef42f78a56c1b89975df7/tests
+- Bradbury contract: https://explorer-bradbury.genlayer.com/address/0x856DD04d1465B3576D3077CF8f8dAC3aF212B688
+- Deployment transaction: https://explorer-bradbury.genlayer.com/tx/0x51bdb26cc5db75d3246b832b8aaff3190f10fb9f44633e121cc7155a3f9a4d56
 
 ## Reviewer path
 
@@ -34,4 +34,6 @@ ModelUseGate is a reusable GenLayer Intelligent Contract that evaluates proposed
 - GenVM lint: passed (3 checks)
 - Contract validation: passed
 - Public methods: 5 (two write, three view)
-- Deployment: not yet performed
+- Bradbury deployment: `ACCEPTED`; finalization window pending when recorded
+- Contract address: `0x856DD04d1465B3576D3077CF8f8dAC3aF212B688`
+- Deployment transaction: `0x51bdb26cc5db75d3246b832b8aaff3190f10fb9f44633e121cc7155a3f9a4d56`
