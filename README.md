@@ -93,7 +93,7 @@ additional transaction links.
 
 - Contract: [`0x856DD04d1465B3576D3077CF8f8dAC3aF212B688`](https://explorer-bradbury.genlayer.com/address/0x856DD04d1465B3576D3077CF8f8dAC3aF212B688)
 - Deployment transaction: [`0x51bdb26cc5db75d3246b832b8aaff3190f10fb9f44633e121cc7155a3f9a4d56`](https://explorer-bradbury.genlayer.com/tx/0x51bdb26cc5db75d3246b832b8aaff3190f10fb9f44633e121cc7155a3f9a4d56)
-- Consensus result: `ACCEPTED` (submitted 26 August 2026)
+- Consensus result: `FINALIZED`, with stored outcome `ACCEPTED` (submitted 26 August 2026)
 
 ## Originality scope
 

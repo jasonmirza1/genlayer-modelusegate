@@ -34,6 +34,6 @@ ModelUseGate is a reusable GenLayer Intelligent Contract that evaluates proposed
 - GenVM lint: passed (3 checks)
 - Contract validation: passed
 - Public methods: 5 (two write, three view)
-- Bradbury deployment: `ACCEPTED`; finalization window pending when recorded
+- Bradbury deployment: `FINALIZED`; stored consensus outcome `ACCEPTED`
 - Contract address: `0x856DD04d1465B3576D3077CF8f8dAC3aF212B688`
 - Deployment transaction: `0x51bdb26cc5db75d3246b832b8aaff3190f10fb9f44633e121cc7155a3f9a4d56`
